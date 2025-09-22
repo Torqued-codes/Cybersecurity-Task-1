@@ -1,0 +1,5 @@
+Device IP :IPaddress135/tcp open  msrpc
+
+Device IP : IPaddress139/tcp open  netbios-ssn
+
+Device IP :IPaddress445/tcp open  microsoft-ds

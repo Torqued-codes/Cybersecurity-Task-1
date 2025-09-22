@@ -1,0 +1,20 @@
+Device IP: 
+Port: 445/tcp (microsoft-ds/SMB)
+Is service necessary?: Not needed for this device.
+Security status: Not sure if up-to-date.
+Known risks: Ransomware & exploits, target of past worms.
+Recommendation: Disable the SMB service if not needed, update OS, block externally.
+
+Device IP: 
+Port: 139/tcp (netbios-ssn)
+Is service necessary?: Usually not required for most devices except file sharing servers.
+Security status: Needs to be patched, and open shares must be secured.
+Known risks: Target for credential theft, man-in-the-middle attacks, and spreading malware like worms.
+Recommendation: Disable file and printer sharing if not needed, block access from the internet, keep Windows up to date.
+
+Device IP: 
+Port: 135/tcp (msrpc)
+Is service necessary?: Needed for some Windows networking tasks, but often not required for everyday use.
+Security status: Ensure all Windows and service updates are applied.
+Known risks: Exploited by malware for remote code execution (e.g., DCOM, Blaster worm).
+Recommendation: Restrict to local network only, disable if not needed, ensure all services are updated and firewall is enabled.
